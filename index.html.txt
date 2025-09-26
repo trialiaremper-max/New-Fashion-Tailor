@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Fashion Tailor</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .service-box {
+      background: #fff;
+      padding: 20px;
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .service-box img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>New Fashion Tailor</h1>
+    <p>आपका विश्वास बनाए रखना ही हमारा काम है</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>हमारे बारे में</h2>
+    <p>New Fashion Tailor में हम सिर्फ़ पुरुषों के लिए कपड़े तैयार करते हैं। यहाँ आपको मिलेगा – कुरता-पजामा, शर्ट-पैंट, कोट, वेस्ट कोट, जोधपुरी कोट, वन साइड कुरता आदि। आपकी मनपसंद डिजाइन के हिसाब से कपड़े सिले जाते हैं।</p>
+  </section>
+
+  <section id="services">
+    <h2>हमारी सेवाएँ</h2>
+    <div class="services">
+      <div class="service-box">
+        <img src="images/jodhpuri.jpg" alt="Jodhpuri Coat">
+        <h3>जोधपुरी कोट</h3>
+      </div>
+      <div class="service-box">
+        <img src="images/suit.jpg" alt="Suit">
+        <h3>सूट और पैंट-कोट</h3>
+      </div>
+      <div class="service-box">
+        <img src="images/kurta.jpg" alt="Kurta Pajama">
+        <h3>कुरता-पजामा</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>संपर्क करें</h2>
+    <p><b>पता:</b> बाबा रामदेवजी मंदिर, बैरवा समाज, मैन मार्केट, 325602, कनवास</p>
+    <p><b>मोबाइल:</b> 123456578</p>
+  </section>
+
+  <footer>
+    <p>© 2025 New Fashion Tailor | Designed with ❤️</p>
+  </footer>
+</body>
+</html>
